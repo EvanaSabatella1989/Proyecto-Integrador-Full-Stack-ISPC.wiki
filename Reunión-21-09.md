@@ -1,0 +1,17 @@
+**Tema: Servicio del automotor**
+
+Definición de de funcionalidades de la página
+
+Wordpress:
+- Pagina de inicio (nombre de fantasía, logo)
+- Definición de servicios (lubricentro, lavadero, service del automotor)
+- Contacto (dirección, telefono, e-mail, redes sociales)
+
+Enlace a app:
+- Login administrador para registro empleados y trabajos. Posteo de noticias, promociones y recomendaciones.
+- Registro de usuario/cliente.
+- Asignación de turnos.
+- Envío de notificaciones y avisos.
+- Historial de trabajos por cliente.
+
+
