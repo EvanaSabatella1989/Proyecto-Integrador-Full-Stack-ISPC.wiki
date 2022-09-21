@@ -1,6 +1,6 @@
 **Tema: Servicio del automotor**
 
-Definición de de funcionalidades de la página
+Definición de las funcionalidades de la página
 
 Wordpress:
 - Pagina de inicio (nombre de fantasía, logo)
