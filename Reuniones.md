@@ -2,13 +2,14 @@
 
 Definición Mapa de Sitio
 
-Falta definir
+**FALTA**
+Web:
+- Crear historias de Usuario
+
 Wordpress:
 - Pagina de inicio (nombre de fantasía, logo)
 - Definición de servicios (lubricentro, lavadero, service del automotor)
 - Contacto (dirección, telefono, e-mail, redes sociales)
-
-Crear historias de Usuario
 
 
 #  Reunión Día 21 09
