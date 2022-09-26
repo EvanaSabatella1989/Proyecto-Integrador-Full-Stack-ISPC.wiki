@@ -2,6 +2,13 @@
 
 Definición Mapa de Sitio
 
+Falta definir
+Wordpress:
+- Pagina de inicio (nombre de fantasía, logo)
+- Definición de servicios (lubricentro, lavadero, service del automotor)
+- Contacto (dirección, telefono, e-mail, redes sociales)
+
+
 
 #  Reunión Día 21 09
 
