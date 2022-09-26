@@ -8,6 +8,7 @@ Wordpress:
 - Definición de servicios (lubricentro, lavadero, service del automotor)
 - Contacto (dirección, telefono, e-mail, redes sociales)
 
+Crear historias de Usuario
 
 
 #  Reunión Día 21 09
