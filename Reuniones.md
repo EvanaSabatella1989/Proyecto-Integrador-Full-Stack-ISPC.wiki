@@ -1,3 +1,10 @@
+#  Reunión Día 26 09
+
+
+
+
+#  Reunión Día 21 09
+
 **Tema: Servicio del automotor**
 
 Definición de las funcionalidades de la página
