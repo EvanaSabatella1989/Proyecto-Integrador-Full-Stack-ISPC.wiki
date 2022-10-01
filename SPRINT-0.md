@@ -1,7 +1,9 @@
 #  Reunión Día 01 10
 
 Se eligió el logo y el nombre institucional para el grupo de trabajo y para el proyecto.
+
 Se designaron las ussues de acuerdo a las US generadas a los distintos colaboradores.
+
 Se continuo completando el formulario IEEE830
 
 #  Reunión Día 26 09
