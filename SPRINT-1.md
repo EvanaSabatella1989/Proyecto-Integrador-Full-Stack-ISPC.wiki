@@ -8,6 +8,7 @@
 
 **11/10**
 -Se discutió diseño pagina web para escritorio.
+
 -consulta sobre MVC
 
 
