@@ -1,1 +1,19 @@
-Welcome to the Proyecto-Integrador-Full-Stack-ISPC wiki!
+Proyecto-Integrador-Full-Stack-ISPC
+
+Reuniones desarrolladas durante el Sprint 0:
+
+21/08 Daily comenzamos a completar documentación a presentar
+
+24/08 Daily continuamos completando documentación
+
+12/09 Daily división de algunas tareas y creación de Repositorio
+
+17/09 Daily terminamos de completar la documentación
+
+21/09 Review revisamos lo que hicimos y acordamos lo que haremos en el próximo Sprint
+
+11/10 Retrospective 
+
+Reuniones desarrolladas durante el Sprint 1:
+
+12/10 Daily corrección de tareas faltantes del Sprint 0
