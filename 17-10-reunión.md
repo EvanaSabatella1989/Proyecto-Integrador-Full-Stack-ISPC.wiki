@@ -1,0 +1,4 @@
+-Se modificó el logo.
+-Se hizo revisión de la estructura.
+-Se definió que se van a subir los diagramas.
+-Se analizaron acciones pendientes, realizadas y en proceso.
