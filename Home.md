@@ -17,3 +17,5 @@ Reuniones desarrolladas durante el Sprint 0:
 Reuniones desarrolladas durante el Sprint 1:
 
 12/10 Daily corrección de tareas faltantes del Sprint 0
+
+14/10 Daily Puesta en marcha del Sprint 1.
