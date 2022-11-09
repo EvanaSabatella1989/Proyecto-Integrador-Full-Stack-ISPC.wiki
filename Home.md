@@ -21,3 +21,11 @@ Reuniones desarrolladas durante el Sprint 1:
 14/10 Daily Puesta en marcha del Sprint 1.
 
 17/10 Daily Nos sacamos las dudas sobre lo que vamos desarrollando
+
+25/10 Retrospective 
+
+Reuniones desarrolladas durante el Sprint 2:
+
+5/11 Daily Inicio del Proyecto Wordpress, lectura de requisitos para Sprint2 y acceso al Hosting
+
+8/11 Daily Decidimos los temas y modificaciones de Wordpress y conexión de DB.
