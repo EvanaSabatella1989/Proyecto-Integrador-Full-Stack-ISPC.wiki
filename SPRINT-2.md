@@ -35,10 +35,10 @@ Integrantes presentes: Sabatella Evana - Franco Mauricio  - Echavarria Martin - 
 # Reunión 14/11/22
 Integrantes presentes: Sabatella Evana - Franco Mauricio  - Echavarria Martin - Salto Claudia - Bravo Estela Margarita- Sierra Pablo - Silvana Vollmann
 
-En el día de la fecha se filmó y edito el video de explicación del trabajo final como cierre del sprint 2
-Se coordinaron las tareas para la presentacion de los demas requeriminetos de la catedra
-Se modifico el sitio wordpress en la solapa de experiencias.
-Se cooordino para subir el contenido a la wiki 
+En el día de la fecha se filmó y editó el video de explicación del trabajo final como cierre del sprint 2.
+Se coordinaron las tareas para la presentación de los demás requerimientos de la cátedra.
+Se modificó el sitio Wordpress en la solapa de experiencias.
+Se coordinó para subir el contenido a la wiki. 
 
 -Enlace sobre el video producido.  https://youtu.be/zh3pxvr8RD8 
 
