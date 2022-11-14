@@ -41,4 +41,5 @@ Se modifico el sitio wordpress en la solapa de experiencias.
 Se cooordino para subir el contenido a la wiki 
 
 -Enlace sobre el video producido.  https://youtu.be/zh3pxvr8RD8 
--Enlace de la página Institucional . https://ispc-develoop.000webhostapp.com/
+
+-Enlace de la página Institucional. https://ispc-develoop.000webhostapp.com/
