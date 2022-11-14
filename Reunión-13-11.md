@@ -1,0 +1,1 @@
+Nos reunimos para planificar el video de los desarrolladores.
