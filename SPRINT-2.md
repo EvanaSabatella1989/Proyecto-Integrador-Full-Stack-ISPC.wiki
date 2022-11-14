@@ -31,3 +31,5 @@ En el día de la fecha se filmó y edito el video de explicación del trabajo fi
 Se coordinaron las tareas para la presentacion de los demas requeriminetos de la catedra
 Se modifico el sitio wordpress en la solapa de experiencias.
 Se cooordino para subir el contenido a la wiki 
+
+-Enlace sobre el video producido.  https://youtu.be/zh3pxvr8RD8 
