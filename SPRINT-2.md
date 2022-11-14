@@ -1,4 +1,4 @@
-# Reunión 06/11/22
+ión 06/11/22
 
 Integrantes presentes: Sabatella Evana - Franco Mauricio - Vollmann Silvana - Echavarria Martin - Salto Claudia - Bravo Estela Margarita
 
@@ -24,6 +24,8 @@ En el día de la fecha se creo el menú de la página institucional con las sigu
 Se repartió la tarea de que cada integrante deberá crear una página por cada tecnologías conocida como grupo.
 La conexión de Python a la base de datos.
 
+# Reunión 13/11/22
+
 # Reunión 14/11/22
 Integrantes presentes: Sabatella Evana - Franco Mauricio  - Echavarria Martin - Salto Claudia - Bravo Estela Margarita- Sierra Pablo - Silvana Vollmann
 
@@ -33,3 +35,4 @@ Se modifico el sitio wordpress en la solapa de experiencias.
 Se cooordino para subir el contenido a la wiki 
 
 -Enlace sobre el video producido.  https://youtu.be/zh3pxvr8RD8 
+-Enlace de la página Institucional . https://ispc-develoop.000webhostapp.com/
