@@ -1,4 +1,4 @@
-ión 06/11/22
+Reunión 06/11/22
 
 Integrantes presentes: Sabatella Evana - Franco Mauricio - Vollmann Silvana - Echavarria Martin - Salto Claudia - Bravo Estela Margarita
 
@@ -25,6 +25,11 @@ Se repartió la tarea de que cada integrante deberá crear una página por cada 
 La conexión de Python a la base de datos.
 
 # Reunión 13/11/22
+Integrantes presentes: Sabatella Evana - Franco Mauricio  - Echavarria Martin - Salto Claudia - Bravo Estela Margarita- Sierra Pablo - Silvana Vollmann
+-Definimos organización del armado del video.
+-Acordamos y redactamos el guión o textos que cada integrante citaría en su exposición para la producción del video.
+-Recordamos concluir tareas pendientes del sprint.
+
 
 # Reunión 14/11/22
 Integrantes presentes: Sabatella Evana - Franco Mauricio  - Echavarria Martin - Salto Claudia - Bravo Estela Margarita- Sierra Pablo - Silvana Vollmann
