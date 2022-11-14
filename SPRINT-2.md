@@ -23,3 +23,11 @@ En el día de la fecha se creo el menú de la página institucional con las sigu
 · Contacto.
 Se repartió la tarea de que cada integrante deberá crear una página por cada tecnologías conocida como grupo.
 La conexión de Python a la base de datos.
+
+# Reunión 14/11/22
+Integrantes presentes: Sabatella Evana - Franco Mauricio  - Echavarria Martin - Salto Claudia - Bravo Estela Margarita- Sierra Pablo - Silvana Vollmann
+
+En el día de la fecha se filmó y edito el video de explicación del trabajo final como cierre del sprint 2
+Se coordinaron las tareas para la presentacion de los demas requeriminetos de la catedra
+Se modifico el sitio wordpress en la solapa de experiencias.
+Se cooordino para subir el contenido a la wiki 
