@@ -40,6 +40,6 @@ Se coordinaron las tareas para la presentación de los demás requerimientos de 
 Se modificó el sitio Wordpress en la solapa de experiencias.
 Se coordinó para subir el contenido a la wiki. 
 
--Enlace sobre el video producido.  https://youtu.be/zh3pxvr8RD8 
+-Enlace del video producido.  https://youtu.be/zh3pxvr8RD8 
 
 -Enlace de la página Institucional. https://ispc-develoop.000webhostapp.com/
