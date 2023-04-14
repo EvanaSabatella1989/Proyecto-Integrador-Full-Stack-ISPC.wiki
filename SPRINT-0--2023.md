@@ -10,7 +10,10 @@ Integrantes reunidos:
 Integrante nuevo: 
 * Francisco Martiniano Erroz 
 
-
+Integrantes bajados del proyecto:
+* Frutos Ariel
+* Medina Gonzalo
+* Savid Agustin
 
 ***
 En día de la fecha se completó el formulario Registro de grupos - Proyecto Integrador
