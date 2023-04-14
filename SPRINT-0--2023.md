@@ -1,0 +1,16 @@
+# Primera Daily del año 2023
+Integrantes reunidos:
+* Evana Daniela Sabatella-
+* Pablo Sierra-
+* Silvana Graciela Vollmann-
+* Claudia Gabriela Salto-
+* Martín Echavarria-
+* Estela Margarita Bravo-
+
+Integrante nuevo: 
+* Francisco Martiniano Erroz 
+
+
+
+***
+En día de la fecha se completó el formulario Registro de grupos - Proyecto Integrador
