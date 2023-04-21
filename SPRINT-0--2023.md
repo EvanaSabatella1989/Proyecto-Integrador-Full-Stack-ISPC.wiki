@@ -6,7 +6,8 @@ Integrantes reunidos:
 * Claudia Gabriela Salto-
 * Martín Echavarria-
 * Estela Margarita Bravo-
-* Franco Mauricio
+* Franco Mauricio-
+* Francisco Martiniano Erroz 
 
 Integrante nuevo: 
 * Francisco Martiniano Erroz 
@@ -21,4 +22,6 @@ Integrantes bajados del proyecto:
 * En día de la fecha se eligió Francisco Martiniano Erroz como el Scrum Master.
 * Se completó el formulario Registro de grupos - Proyecto Integrador.
 * Debatimos sobre las nuevas modificaciones a realizar en la página web para un e-commerce.
+* Se actualizó la documentación IEEE 830.
+* Se planteó las nuevas US con sus respectivas TK.
 
