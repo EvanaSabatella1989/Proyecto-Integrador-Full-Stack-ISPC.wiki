@@ -25,3 +25,7 @@ Integrantes bajados del proyecto:
 * Se actualizó la documentación IEEE 830.
 * Se planteó las nuevas US con sus respectivas TK.
 
+#21/4
+
+En el dia de hoy se estuvo terminando con la documentacion del IEEE-830, se agregaron U.S con respecto al modulo e-commerce y fueron asignadas al equipo de trabajo para su futura elaboracion.
+
