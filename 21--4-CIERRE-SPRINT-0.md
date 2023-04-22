@@ -1,1 +1,0 @@
-En el dia de hoy se estuvo terminando con la documentacion del IEEE-830, se agregaron U.S con respecto al modulo e-commerce y fueron asignadas al equipo de trabajo para su futura elaboracion.
