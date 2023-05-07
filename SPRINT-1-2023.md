@@ -9,3 +9,6 @@ Se habló con el equipo algunas tareas a realizar para avanzar con el SPRINT 1, 
 # 05/05
  se agregaron al github del proyecto el D.E.R , se realizo el script de la D.B en MySQL, se crearon los diagramas de clases y casos de uso.
  Tambien se pasaron los archivos HTML del proyecto previo a una SPA en ANGULAR y se crearon sus correspondientes modulos y componentes.
+
+# 06/05
+En el día de la fecha cada integrante del equipo subio al gitHub los componentes repartidos previamente. Se cerraron las issues completadas y se actualizó el diagrama de clases.
