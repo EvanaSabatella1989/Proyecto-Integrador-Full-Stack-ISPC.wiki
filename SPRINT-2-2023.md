@@ -2,10 +2,10 @@ Inicio del sprint 2
 
 18/05 División de algunas tareas de Front y otras de Back entre los integrantes del equipo.
 * Creación de API Rest de prueba, para los servicios ofrecidos y llamado mediante Data binding.
-19/05 
+19/05 Modificaciones del Front y del Back:
 * Creación de API Rest de prueba, para los productos ofrecidos y llamado mediante Data binding.
 * Instalación de Django.
 * Establecimiento del modelo de base de datos del primer sprint en Django usando clases.
-20/05
+20/05 Back:
 * Creación de un ABM (CRUD) de productos/servicios utilizando el panel de control de Django.
 * Incorporación del sistema de usuarios en Django-Admin (registro, login y roles).
