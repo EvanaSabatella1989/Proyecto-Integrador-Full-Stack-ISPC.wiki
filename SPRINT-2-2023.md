@@ -14,6 +14,9 @@ Inicio del sprint 2
 
 21/05 crud:
 - Agregamos nuevos productos en el panel de control de Django.
+- Editamos, actualizamos y eliminamos servicios creados.
+![CREAR - MODIFICAR ACTUALIZAR SERVICIO](https://github.com/EvanaSabatella1989/Proyecto-Integrador-Full-Stack-ISPC/assets/106541936/2377ce65-5e59-4b49-a340-9e4245d41b4d)
+
 ![CREATE PRODUCT](https://github.com/EvanaSabatella1989/Proyecto-Integrador-Full-Stack-ISPC/assets/106626753/0ddfd780-d329-4632-8d6b-356339567a82)
 
 
