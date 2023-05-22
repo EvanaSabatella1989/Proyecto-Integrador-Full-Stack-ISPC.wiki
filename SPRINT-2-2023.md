@@ -11,3 +11,9 @@ Inicio del sprint 2
 20/05 Back:
 * Creación de un ABM (CRUD) de productos/servicios utilizando el panel de control de Django.
 * Incorporación del sistema de usuarios en Django-Admin (registro, login y roles).
+
+21/05 crud:
+- Agregamos nuevos productos en el panel de control de Django.
+![CREATE PRODUCT](https://github.com/EvanaSabatella1989/Proyecto-Integrador-Full-Stack-ISPC/assets/106626753/0ddfd780-d329-4632-8d6b-356339567a82)
+
+
