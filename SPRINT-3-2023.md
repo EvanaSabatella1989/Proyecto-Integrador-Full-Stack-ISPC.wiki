@@ -28,7 +28,7 @@ Backend:
 
 Definición de la Api Rest y los endpoints necesarios para las funcionalidades de Registro / Alta de productos/servicios ( mediante su panel de control de Administrador).
 
-* 02/05 
+* 02/06 
 
 Backend:
 
